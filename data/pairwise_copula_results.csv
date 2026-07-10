@@ -1,0 +1,7 @@
+"pair","AIC_gaussian","AIC_t","preferred"
+"g_gdp - d_lcrb",-8.982348920755,-7.23467997877051,"Gaussian"
+"g_gdp - d_lwal",-21.0204790794391,-20.6730210993539,"Gaussian"
+"g_gdp - d_fed",-4.96038986063706,-6.55533276508627,"t-copula"
+"d_lcrb - d_lwal",-3.91990248688239,-3.67880930218656,"Gaussian"
+"d_lcrb - d_fed",0.259872618314755,0.979857093258368,"Gaussian"
+"d_lwal - d_fed",-35.0956420787996,-36.1120445026586,"t-copula"
